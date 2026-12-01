@@ -1,1 +1,28 @@
+function range(inicio, fim, passo = 1) {
 
+if (fim === undefined) {
+       fim = inicio;
+        inicio = 1;
+}
+
+const gerarCrescente = () => {
+  const resultado = [];
+  for (let i = inicio; i <= fim; i += passo) {
+      resultado.push(i);   
+  }
+  return resultado;
+}
+
+const gerarDecrescente = () => {
+  const resultado = []; 
+    for (let i = inicio; i >= fim; i -= passo) {
+        resultado.push(i);
+    }
+    return resultado;
+}
+}
+if (inicio < fim) {
+    return gerarCrescente();
+}   else{
+    return gerarDecrescente();
+}
