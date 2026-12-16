@@ -1,1 +1,27 @@
+while (true) {
+  //Leitura de dois valores do usuário
+  const inicio = parseInt(prompt("Digite o primeiro número:"));
+  const fim = parseInt(prompt("Digite o segndo número:"));
 
+  const impares = [];
+
+  // Percorre de 'inicio' até 'fim' e guardar os ímpares
+  for (let i = inicio; i <= fim; i++) {
+    if (i % 2 !== 0) {
+      impares.push(i);
+    }
+  }
+
+  //Verifica se encontrou pelo menos 5 ímpares
+  if (impares.length >= 5) {
+    
+    const soma = impares
+      .slice(0, 5)
+      .reduce((acc, n) => acc + n, 0);
+
+    alert(`A soma dos 5 primeiros ímpares é: ${soma}`);
+    break; // Encerra o programa
+  } else {
+    alert("O intervalo não possui pelo menos 5 números ímpares. Informe um novo intervalo!");
+  }
+}
