@@ -1,8 +1,5 @@
 ### QUESTÕES DISCURSIVAS ###
 
-
-## Questão 01 - O que precisamos fazer para adicionar um script na seção *<head>*de uma página HTML e definir que ele só deve ser executado ao finalizar o carregamento da página? ##
-
 ## Questão 01 - O que precisamos fazer para adicionar um script na seção <head> de uma página HTML e definir que ele só deve ser executado ao finalizar o carregamento da página?
 Adicionar a tag <script> dentro da seção <head> apontando para o arquivo JavaScript com o atributo src.
 
